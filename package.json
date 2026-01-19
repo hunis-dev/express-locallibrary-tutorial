@@ -5,12 +5,14 @@
     "node": ">=22.0.0"
   },
   "private": true,
-  "scripts": {
-    "start": "node ./bin/www",
-    "devstart": "nodemon ./bin/www",
-    "serverstart": "DEBUG=express-locallibrary-tutorial:* npm run devstart",
-    "test": "node --test"
-  },
+    "scripts": {
+      "start": "node ./bin/www",
+      "devstart": "nodemon ./bin/www",
+      "serverstart": "DEBUG=express-locallibrary-tutorial:* npm run devstart",
+      "test": "jest --runInBand",
+      "test:node": "node --test",
+      "coverage": "jest --coverage --runInBand"
+    },
   "dependencies": {
     "compression": "^1.8.0",
     "cookie-parser": "^1.4.7",
@@ -26,6 +28,7 @@
     "pug": "^3.0.3"
   },
   "devDependencies": {
+    "jest": "^30.2.0",
     "mongodb-memory-server": "^10.1.4",
     "nodemon": "^3.1.10",
     "supertest": "^7.1.1"
